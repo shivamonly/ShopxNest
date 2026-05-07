@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#1E3932">
+  <title>Customers — ShopNest</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;0,700;1,300;1,400&family=Outfit:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="customers">
+
+<nav class="navbar">
+  <div class="nav-inner">
+    <a class="nav-brand" href="index.html"><div class="brand-mark">🛍</div><span>ShopNest</span></a>
+    <button class="nav-toggle" id="navToggle"><span></span><span></span><span></span></button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html">Dashboard</a></li>
+      <li><a href="customers.html" class="active">Customers</a></li>
+      <li><a href="products.html">Products</a></li>
+      <li><a href="payments.html">Payments</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </div>
+</nav>
+
+<div class="page-hero">
+  <div class="page-hero-inner">
+    <div class="page-hero-eyebrow">People</div>
+    <h1>Customer <em>Management</em></h1>
+    <p>View, add, edit and manage all registered customers in your platform.</p>
+  </div>
+</div>
+
+<div class="container">
+  <div class="section-sm">
+    <div class="section-header">
+      <div><div class="section-label">Directory</div><div class="section-title">All <em>Customers</em></div></div>
+      <button class="btn btn-primary" onclick="openAddCustomer()">+ New Customer</button>
+    </div>
+
+    <div class="table-wrap fade-up">
+      <div class="table-toolbar">
+        <div class="table-search">
+          <span style="color:var(--silver)">⌕</span>
+          <input type="text" id="tableSearch" placeholder="Search customers…" autocomplete="off">
+        </div>
+      </div>
+      <div class="table-responsive">
+        <table>
+          <thead><tr><th>#</th><th>Customer</th><th class="hide-sm">Phone</th><th class="hide-xs">City</th><th class="hide-sm">Points</th><th>Status</th><th class="hide-xs">Joined</th><th>Actions</th></tr></thead>
+          <tbody id="customers-tbody"></tbody>
+        </table>
+      </div>
+      <div class="table-pagination" id="customers-pagination"></div>
+    </div>
+  </div>
+</div>
+
+<footer class="footer">
+  <div class="footer-grid">
+    <div><div class="footer-brand-row"><div class="brand-mark" style="width:32px;height:32px;border-radius:50%;background:var(--jade);display:flex;align-items:center;justify-content:center;font-size:.85rem">🛍</div><span>ShopNest</span></div><p class="footer-tagline">Premium Shopping, Refined. A modern customer &amp; product management platform.</p></div>
+    <div class="footer-col"><h4>Navigate</h4><a href="index.html">Dashboard</a><a href="customers.html">Customers</a><a href="products.html">Products</a><a href="payments.html">Payments</a><a href="contact.html">Contact</a></div>
+    <div class="footer-col"><h4>Quick Actions</h4><a href="customers.html">View Customers</a><a href="products.html">Browse Products</a><a href="payments.html">View Payments</a><a href="contact.html">Send Message</a></div>
+    <div class="footer-col"><h4>Platform</h4><a href="#">Static HTML/JS</a><a href="#">Netlify Hosted</a><a href="#">Responsive Design</a><a href="#">Minimalist UI</a></div>
+  </div>
+  <div class="footer-bottom">&copy; 2025 ShopNest. Crafted with precision.</div>
+</footer>
+<script src="js/app.js"></script>
+</body>
+</html>

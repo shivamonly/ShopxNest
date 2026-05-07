@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#1E3932">
+  <title>Payments — ShopNest</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;0,700;1,300;1,400&family=Outfit:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="payments">
+
+<nav class="navbar">
+  <div class="nav-inner">
+    <a class="nav-brand" href="index.html"><div class="brand-mark">🛍</div><span>ShopNest</span></a>
+    <button class="nav-toggle" id="navToggle"><span></span><span></span><span></span></button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html">Dashboard</a></li>
+      <li><a href="customers.html">Customers</a></li>
+      <li><a href="products.html">Products</a></li>
+      <li><a href="payments.html" class="active">Payments</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </div>
+</nav>
+
+<div class="page-hero">
+  <div class="page-hero-inner">
+    <div class="page-hero-eyebrow">Finance</div>
+    <h1>Payment <em>Records</em></h1>
+    <p>Track and analyse all transactions, payment methods, and order statuses.</p>
+  </div>
+</div>
+
+<div class="container">
+  <!-- Stats -->
+  <div class="stats-grid">
+    <div class="stat-card sc-jade  fade-up"><div class="stat-card-icon sci-jade">💰</div><div class="stat-label">Total Revenue</div><div class="stat-value" id="pay-revenue" style="font-size:1.3rem">—</div><div class="stat-sub">Completed only</div></div>
+    <div class="stat-card sc-latte fade-up delay-1"><div class="stat-card-icon sci-latte">✓</div><div class="stat-label">Completed</div><div class="stat-value" id="pay-completed">—</div><div class="stat-sub">Successful orders</div></div>
+    <div class="stat-card sc-siren fade-up delay-2"><div class="stat-card-icon sci-siren">⏳</div><div class="stat-label">Pending</div><div class="stat-value" id="pay-pending">—</div><div class="stat-sub">Awaiting payment</div></div>
+    <div class="stat-card sc-silver fade-up delay-3"><div class="stat-card-icon sci-silver">↩</div><div class="stat-label">Failed / Refunded</div><div class="stat-value" id="pay-issues">—</div><div class="stat-sub">Need attention</div></div>
+  </div>
+
+  <!-- Charts -->
+  <div class="two-col section-sm">
+    <div class="table-wrap fade-up">
+      <div class="panel-header"><div><div class="section-label">Analytics</div><div class="panel-title">Revenue by Method</div></div></div>
+      <div class="bar-chart" id="method-chart"></div>
+    </div>
+    <div class="table-wrap fade-up delay-1">
+      <div class="panel-header"><div><div class="section-label">Overview</div><div class="panel-title">Status Breakdown</div></div></div>
+      <div class="bar-chart" id="status-chart"></div>
+    </div>
+  </div>
+
+  <!-- Table -->
+  <div class="section-sm" style="padding-top:0">
+    <div class="table-wrap fade-up">
+      <div class="table-toolbar">
+        <div><div class="section-label">All Records</div><div class="panel-title">Transactions</div></div>
+        <div class="flex gap-2" style="flex-wrap:wrap">
+          <select id="sf" class="filter-select">
+            <option value="">All Statuses</option>
+            <option>Completed</option><option>Pending</option><option>Failed</option><option>Refunded</option>
+          </select>
+          <select id="mf" class="filter-select">
+            <option value="">All Methods</option>
+            <option>Credit Card</option><option>Debit Card</option><option>UPI</option>
+            <option>Net Banking</option><option>Wallet</option><option>Cash on Delivery</option>
+          </select>
+        </div>
+      </div>
+      <div class="table-responsive">
+        <table>
+          <thead><tr><th>Order</th><th>Customer</th><th class="hide-xs">Product</th><th class="hide-sm">Qty</th><th class="hide-sm">Disc.</th><th>Total</th><th class="hide-xs">Method</th><th>Status</th><th class="hide-sm">Date</th></tr></thead>
+          <tbody id="payments-tbody"></tbody>
+        </table>
+      </div>
+      <div class="table-pagination" id="payments-pagination"></div>
+    </div>
+    <div class="note"><span class="note-icon">📌</span><span>All payment data shown is for demonstration purposes only. Transaction IDs and amounts are dummy records created for this project.</span></div>
+  </div>
+</div>
+
+<footer class="footer">
+  <div class="footer-grid">
+    <div><div class="footer-brand-row"><div class="brand-mark" style="width:32px;height:32px;border-radius:50%;background:var(--jade);display:flex;align-items:center;justify-content:center;font-size:.85rem">🛍</div><span>ShopNest</span></div><p class="footer-tagline">Premium Shopping, Refined. A modern customer &amp; product management platform.</p></div>
+    <div class="footer-col"><h4>Navigate</h4><a href="index.html">Dashboard</a><a href="customers.html">Customers</a><a href="products.html">Products</a><a href="payments.html">Payments</a><a href="contact.html">Contact</a></div>
+    <div class="footer-col"><h4>Quick Actions</h4><a href="customers.html">View Customers</a><a href="products.html">Browse Products</a><a href="payments.html">View Payments</a><a href="contact.html">Send Message</a></div>
+    <div class="footer-col"><h4>Platform</h4><a href="#">Static HTML/JS</a><a href="#">Netlify Hosted</a><a href="#">Responsive Design</a><a href="#">Minimalist UI</a></div>
+  </div>
+  <div class="footer-bottom">&copy; 2025 ShopNest. Crafted with precision.</div>
+</footer>
+<script src="js/app.js"></script>
+</body>
+</html>

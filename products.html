@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#1E3932">
+  <title>Products — ShopNest</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;0,700;1,300;1,400&family=Outfit:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="products">
+
+<nav class="navbar">
+  <div class="nav-inner">
+    <a class="nav-brand" href="index.html"><div class="brand-mark">🛍</div><span>ShopNest</span></a>
+    <button class="nav-toggle" id="navToggle"><span></span><span></span><span></span></button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html">Dashboard</a></li>
+      <li><a href="customers.html">Customers</a></li>
+      <li><a href="products.html" class="active">Products</a></li>
+      <li><a href="payments.html">Payments</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </div>
+</nav>
+
+<div class="page-hero">
+  <div class="page-hero-inner">
+    <div class="page-hero-eyebrow">Catalogue</div>
+    <h1>Product <em>Collection</em></h1>
+    <p>Curated premium products across all categories, crafted with quality in mind.</p>
+  </div>
+</div>
+
+<div class="container">
+  <div class="section-sm">
+    <!-- Stats -->
+    <div class="stats-grid" style="grid-template-columns:repeat(4,1fr)">
+      <div class="stat-card sc-jade  fade-up"><div class="stat-card-icon sci-jade">📦</div><div class="stat-label">Products</div><div class="stat-value">15</div></div>
+      <div class="stat-card sc-latte fade-up delay-1"><div class="stat-card-icon sci-latte">★</div><div class="stat-label">Featured</div><div class="stat-value">7</div></div>
+      <div class="stat-card sc-siren fade-up delay-2"><div class="stat-card-icon sci-siren">₹</div><div class="stat-label">Avg Price</div><div class="stat-value" style="font-size:1.3rem">₹9,271</div></div>
+      <div class="stat-card sc-silver fade-up delay-3"><div class="stat-card-icon sci-silver">🏭</div><div class="stat-label">Total Stock</div><div class="stat-value">903</div></div>
+    </div>
+
+    <div class="section-header" style="margin-top:2rem">
+      <div><div class="section-label">Explore</div><div class="section-title">All <em>Products</em></div></div>
+    </div>
+
+    <!-- Filters -->
+    <div class="filter-wrap">
+      <div class="filter-bar">
+        <button class="filter-chip active" data-cat="all">All (15)</button>
+        <button class="filter-chip" data-cat="Electronics">Electronics (7)</button>
+        <button class="filter-chip" data-cat="Furniture">Furniture (2)</button>
+        <button class="filter-chip" data-cat="Fitness">Fitness (2)</button>
+        <button class="filter-chip" data-cat="Kitchen">Kitchen (3)</button>
+        <button class="filter-chip" data-cat="Accessories">Accessories (1)</button>
+        <button class="filter-chip" data-cat="Home Decor">Home Decor (1)</button>
+      </div>
+    </div>
+
+    <!-- Grid -->
+    <div class="product-grid" id="product-grid"></div>
+  </div>
+</div>
+
+<footer class="footer">
+  <div class="footer-grid">
+    <div><div class="footer-brand-row"><div class="brand-mark" style="width:32px;height:32px;border-radius:50%;background:var(--jade);display:flex;align-items:center;justify-content:center;font-size:.85rem">🛍</div><span>ShopNest</span></div><p class="footer-tagline">Premium Shopping, Refined. A modern customer &amp; product management platform.</p></div>
+    <div class="footer-col"><h4>Navigate</h4><a href="index.html">Dashboard</a><a href="customers.html">Customers</a><a href="products.html">Products</a><a href="payments.html">Payments</a><a href="contact.html">Contact</a></div>
+    <div class="footer-col"><h4>Quick Actions</h4><a href="customers.html">View Customers</a><a href="products.html">Browse Products</a><a href="payments.html">View Payments</a><a href="contact.html">Send Message</a></div>
+    <div class="footer-col"><h4>Platform</h4><a href="#">Static HTML/JS</a><a href="#">Netlify Hosted</a><a href="#">Responsive Design</a><a href="#">Minimalist UI</a></div>
+  </div>
+  <div class="footer-bottom">&copy; 2025 ShopNest. Crafted with precision.</div>
+</footer>
+<script src="js/app.js"></script>
+</body>
+</html>
